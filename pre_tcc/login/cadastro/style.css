@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Ga+Maamli&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('https://t3.ftcdn.net/jpg/04/59/95/60/360_F_459956036_JXcJ0vzTzr2GFFpUcNsCT7CCaSDRKgtt.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(30px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+}
+.container h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+
+.conteudo{
+    width: 80%;
+    height: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: absolute;
+}
+
+
+.pConteudo{
+    display: flex;
+    z-index: 2;
+    position: relative;
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+.pConteudo .sColuna{
+    z-index:11;
+}
+
+.pColuna{
+    text-align: center;
+    width: 40%;
+    z-index: 10;
+}
+.sColuna{
+    text-align: center;
+    width: 60%;
+
+}
+
+
+.caixaEntrada{
+    position: relative;
+    width: 100%;
+    height: 50%;
+    margin: 10px 0;
+}
+
+.caixaEntrada input{
+    width: 50%;
+    height: 50%;
+    background-color: transparent;
+    border: 2px solid  rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    outline: none;
+    font-size: 14px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+    align-items: center;
+}
+.caixaEntrada input::placeholder{
+    color: #c5c5c5;
+}
+
+.caixaEntrada i {
+    position: absolute;
+    transform: translateY(80%);
+    margin-left: -7%;
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+
+.lembreMe {
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+.lembreMe label input{
+    accent-color: #fff;
+    margin-right: 5px;
+}
+
+.lembreMe label a{
+    text-decoration: none;
+    color: #fff;
+}
+.lembreMe label a:hover{
+    text-decoration: underline;
+}
+
+
+.criarr{
+    width: 70%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    margin-top: 20px;
+    
+}
+.criarr{
+    margin-left: 80px;
+}
+.criarr:hover{
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2) ;
+    color: #fff;
+    transition: 0.5s;
+}
+.cria{
+     width: 70%;
+    height: 50px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    margin-top: 20px;
+    color: #fff;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.466) ;
+}
+.cria:hover{
+    color: #333;
+    background-color: #fff;
+    transition: 0.5s;
+}
+
+
+.login{
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+.login a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+.login a:hover{
+    text-decoration: underline;
+}
+
+
+p{
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 25px;
+}
+
+/* mudar ordem */
+.sConteudo {
+    z-index: 1;
+    display: none; 
+    position: relative;
+}
+.sConteudo .pColuna{
+    order: 2;
+    z-index: -1;
+}
+.sConteudo .sColuna{
+    order: 1;
+    z-index: -1;
+}
+
+.estudante-js .pConteudo .pColuna, .estudante-js .pConteudo .sColuna{
+    z-index: -1;
+
+}
+.estudante-js .pConteudo .pColuna, .estudante-js .pConteudo .sColuna{
+    z-index: 11;
+
+}
+
+.estudante-js .conteudo::before{
+    left: 60%;
+}¨
+
+.publicador-js .pConteudo .pColuna, .publicador-js .pConteudo .sColuna{
+    z-index: 11;}
+
+.publicador-js .pConteudo .pColuna, .publicador-js .pConteudo .sColuna{
+    z-index: -1;
+    
+}
+
+/* Quando clicar no botão de publicador */
+body.publicador-js .pConteudo { display: none; }
+body.publicador-js .sConteudo { display: flex; }
+
+/* Quando clicar no botão estudante */
+body.estudante-js .pConteudo { display: flex; }
+body.estudante-js .sConteudo { display: none; }

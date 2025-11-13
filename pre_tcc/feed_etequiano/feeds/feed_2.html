@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/post.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+   <link rel="shortcut icon" href="/img/cpsNatalina.png" type="image/x-icon">
+  <title>Feed publicador</title>
+</head>
+<body>
+
+  <header>
+    <div class="topo">
+      <h4>BLOG ETEC</h4>
+      <nav class="horizontal" >
+        <ul>
+            <li><a href="/feed_publicador/feeds/feed_1.html">Notícias</a></li>
+            <li><a href="/feed_publicador/feeds/feed_2.html">Eventos</a></li>
+            <li><a href="/menu/sobre/sobre.html">Sobre</a></li>
+            <li><img src="/img/cpsNatalina.png" alt="logo da CPS"></li>
+        </ul>
+      </nav>
+    </div>  
+  </header>
+
+  <div class="container">
+    <nav class="lateral">
+      <ul>
+        <li><a href="/perfil/index.html"><i class="bx bx-compass"></i> Perfil</a></li>
+        <li><a href="/menu/favoritos/fav.html"><i class="bx bx-star"></i> Favoritos</a></li>
+        <li><a href="/menu/info/info.html"><i class="bx bx-info-circle"></i> Informações</a></li>
+      </ul>
+      <img class="logoBaixo" src="https://dadosabertos.sp.gov.br/uploads/group/2025-04-23-182117.7405532024logo55anoscpsgov24-25reguahorizontalhorizontalcor.png" alt="logo da CPS">
+      <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    </nav>
+
+
+    <main>
+
+      <!--Quando não tiver post-->
+      <div class="semPost">
+        <p>Ainda não existe nenhum post..</p>
+      </div>
+
+
+      <div class="post" id="post">
+
+        <div class="topoPost">
+            <img id="imgPerfil" class="perfil" alt="Foto de perfil">
+            <h3 id="Ptitulo"></h3>
+        </div>
+
+        
+        <img id="Pimagem" alt="Imagem do post">
+        <p id="Pdescricao"> </p>
+        <div class="icones">
+          <div class="in">
+            <i class="fa-regular fa-heart" id="curtir"></i>
+            <i class="fa-regular fa-comment" id="comentar"></i>
+            <i class="fa-regular fa-paper-plane" id="enviar"></i>
+          </div>
+          <div class="con">
+            <i class="fa-regular fa-bookmark" id="salvar"></i>
+          </div>
+        </div>
+
+        <div class="comentarios" id="comentarios"> <!---aqui fica os comentarios--> </div>
+      </div>
+
+      <div id="feed"><!--aqui fica o post--> </div>
+
+
+
+    </main>
+
+  </div> 
+  <script src="../js/script.js"></script>
+  <script src="../js/post.js"></script>
+</body>
+</html>

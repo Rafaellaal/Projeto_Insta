@@ -1,0 +1,136 @@
+.criarP {
+    display: none; 
+    background-color: white;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #ff0000b6;
+    margin-bottom: 20px;
+    height: 400px;
+}
+.criarP textarea {
+    width: 80%;
+    margin-bottom: 7%;
+    padding: 9px;
+    border-radius: 9px;
+    border: 1px solid #ff00004b;       
+}
+.criarP label{
+    display: block;
+    margin-right: 170px;
+    font-weight: bold;
+    
+ }
+#imgm{
+    width: 70%;
+    margin-bottom: 4%;
+    padding: 6px;
+    border-radius: 10px;
+    border: 1px solid #fa5b5b4b;
+} 
+    
+
+#btnPostar {
+    width: 100%;
+    color: white; 
+    background-color: #ff0909;
+    border: 1px solid rgb(255, 30, 30);
+    border-radius: 15px;
+    padding: 10px;
+    cursor: pointer;
+        
+}
+
+#btnPostar:hover {
+    border: 1px solid blue;
+    background-color: #0056f6;
+}
+
+.post {
+    width: 600px; 
+    height: 600px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #ccc;
+    padding: 10px;
+    display: none;
+}
+
+.post img {
+    width: 90%;
+    border-radius: 10px;
+    margin-top: 4%;
+    height: 400px; 
+    object-fit: cover;
+    margin-left: 30px;
+    }
+
+
+.topoPost {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    }
+.topoPost img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #ddd;
+    }
+
+.perfil {
+    width: 10px;
+    height: 30px;
+    border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #ddd;
+    }
+
+
+    h2{
+        text-align: center;
+        color: #000000;
+        font-size: 35px;
+    }
+
+
+    
+
+.icones {
+    display: flex;
+    font-size: 22px;
+    padding: 10px 30px;
+    justify-content: space-between;
+}
+.in  i{
+    display: inline-block;
+    gap: 100px;
+    }
+.on i{
+    display: flex;
+    gap: 100px;
+}
+.cones i {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.icones i:hover {
+    color: #0095f6;
+}
+
+.comentarios {
+    margin-top: 10px;
+}
+
+.comentarios input {
+        width: 90%;
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+}
+#Pdescricao{
+    margin-left: 80px;
+        
+}

@@ -1,0 +1,170 @@
+    @import url('https://fonts.googleapis.com/css2?family=Ga+Maamli&family=Momo+Signature&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+    body {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+   
+
+    /* Cabeçalho horizontal (topo) */
+    .topo {
+        background-color: #b8d3ff;
+        color: white;
+        padding: 10px 0.1px;
+        font-size: 20px;
+        display: flex;                 
+        align-items: center;          
+    }
+
+    .horizontal ul {
+      list-style: none;
+      margin: 0;
+      padding: 0 70px; 
+      display: flex;
+      align-items: center;
+      justify-content: flex-start; /*pra ficar na esquerda*/
+      gap: 10px; 
+    }
+    .horizontal li {
+      margin: 0;
+      padding: 0;
+      margin-left: 300px;
+    }
+    .horizontal a {
+      text-decoration: none;
+      color: rgb(0, 16, 104);
+      font-weight: bold;
+      padding: 10px;
+      transition: 0.2s;
+    }
+    .horizontal a:hover {
+      color: #ffffff;
+    }
+
+    .logo-menu {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .topo h4{
+      margin-left: 70px;
+      margin-top: 10px;
+    }
+
+    h4{ 
+        margin: 0;
+        padding: 0;
+        font-family: "Momo Signature", cursive;
+        font-weight: 550px;
+        color: rgb(255, 255, 255);
+    }
+    header img{
+      width: 70px;
+      height: 70px;
+      margin: 10px;
+      margin-left: 100px;
+    }
+
+
+
+    /* menu lateral + conteúdo */
+    .container {
+        display: flex;
+        flex: 1;
+    }
+    /* Menu vertical (lateral) */
+    .lateral {
+      background-color: #b8d3ff;
+      width: 230px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .lateral a:hover {
+        color: #0059ff;
+        
+    }
+    .lateral ul {
+      list-style: none;
+      padding: 2px;
+    }
+    .lateral li {
+      padding: 90px;
+    }
+    .lateral a {
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 10px; /* espaço entre ícone e texto */
+    }
+    .lateral i {
+      font-size: 25px; 
+      color: rgb(0, 81, 255);
+    }
+  
+
+
+    /*conteúdo principal*/
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center; 
+      gap: 20px; 
+      justify-content: center;
+    }
+
+    .logoBaixo {
+      width: 160px;
+      
+    }
+
+
+    /*quando não tiver post*/
+    .semPost {
+      background-color: transparent;
+      color: #0000006c;
+      width: 500px;
+      height: 500px;
+      display: flex;
+      justify-content: center;  
+      align-items: center;      
+      border-radius: 15px;      
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 30px;        
+      box-shadow: 0 0 10px rgba(0, 32, 216, 0.5);
+      max-width: 550px;
+    }
+
+
+    /*botão de criar um novo post*/
+      .criar {
+      position: fixed; /*faz ficar sempre visível, mesmo rolando a página*/
+      bottom: 30px;   
+      left: 55%;       
+      background-color: #fdfdff;
+      color: rgb(0, 119, 255);
+      border: none;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      font-size: 35px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.76);
+      transition: 0.3s;
+    }
+    .criar:hover {
+      background-color: rgb(39, 140, 255);
+      color:#fdfdff ;
+    }
+
+
+    
